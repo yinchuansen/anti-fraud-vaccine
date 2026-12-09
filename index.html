@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>反诈疫苗 · 给长辈的诈骗模拟演练平台</title>
+  <meta name="description" content="反诈疫苗：基于真实案例改编，在安全沙箱中动态生成长辈高频诈骗场景的模拟短信，通过闯关答题完成主动免疫训练，生成可视化反诈免疫力报告。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ==================== 顶部导航栏 ==================== -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <div class="container">
+        <a class="logo" href="index.html">
+          <span class="logo-icon" aria-hidden="true">🛡️</span>
+          <span>反诈疫苗</span>
+        </a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">首页</a></li>
+          <li><a href="quiz.html">答题实战</a></li>
+          <li><a href="analyze.html">骗局解剖台</a></li>
+          <li><a href="atlas.html">反诈图鉴</a></li>
+          <li><a href="report.html">免疫力报告</a></li>
+          <li><a href="share.html">微信分享</a></li>
+          <li><a href="#safety">安全保障</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+
+    <!-- ==================== Banner ==================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-text">
+          <span class="badge-sim hero-tag">🧪 模拟演练 · 非真实消息</span>
+          <h1 class="hero-title">反诈疫苗<br><span class="accent">给长辈的诈骗模拟演练</span></h1>
+          <p class="hero-subtitle">从事后科普，升级为主动免疫训练</p>
+          <p class="hero-desc">
+            基于真实案例改编，在安全沙箱中动态生成长辈高频场景的模拟短信与话术，
+            通过闯关答题完成反诈训练，演练结束生成可视化反诈免疫力报告。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="quiz.html">开始答题演练 →</a>
+            <a class="btn btn-outline" href="#intro">了解疫苗原理</a>
+          </div>
+          <p class="hero-note">🔒 全程沙箱模拟 · 不发送任何真实信息 · 不采集敏感隐私</p>
+        </div>
+
+        <!-- 【占位插画 · 可替换】
+             当前为内联 SVG 占位插画（离线可用、加载快）。
+             替换真实素材时：删除下方 <svg>…</svg>，改为
+             <img src="assets/hero.png" alt="反诈疫苗演练示意图"> 即可，样式已适配。 -->
+        <figure class="hero-figure" aria-label="反诈疫苗示意图：手机收到模拟短信，盾牌提供保护">
+          <svg viewBox="0 0 420 360" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#3b5bdb"/>
+                <stop offset="1" stop-color="#1e3a8a"/>
+              </linearGradient>
+            </defs>
+            <!-- 背景装饰 -->
+            <circle cx="210" cy="185" r="165" fill="#ffffff" opacity="0.65"/>
+            <circle cx="352" cy="66" r="24" fill="#ffd9b3"/>
+            <circle cx="66" cy="58" r="13" fill="#c7d7ff"/>
+            <circle cx="382" cy="252" r="10" fill="#c7d7ff"/>
+            <path d="M40 300 h22 M51 289 v22" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+            <!-- 手机 -->
+            <rect x="48" y="104" width="152" height="238" rx="26" fill="#ffffff" stroke="#1e3a8a" stroke-width="4"/>
+            <rect x="102" y="118" width="44" height="7" rx="3.5" fill="#d9e2f2"/>
+            <!-- 模拟短信气泡 1 -->
+            <rect x="64" y="140" width="66" height="22" rx="11" fill="#f97316"/>
+            <text x="97" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">模拟短信</text>
+            <rect x="64" y="170" width="120" height="66" rx="12" fill="#f1f5fb" stroke="#d9e2f2" stroke-width="2"/>
+            <rect x="76" y="184" width="96" height="8" rx="4" fill="#b9c6e2"/>
+            <rect x="76" y="200" width="78" height="8" rx="4" fill="#b9c6e2"/>
+            <rect x="76" y="216" width="58" height="8" rx="4" fill="#b9c6e2"/>
+            <!-- 模拟短信气泡 2 -->
+            <rect x="64" y="250" width="120" height="52" rx="12" fill="#fff1e6" stroke="#fcd9b8" stroke-width="2"/>
+            <rect x="76" y="264" width="88" height="8" rx="4" fill="#f4b98a"/>
+            <rect x="76" y="280" width="64" height="8" rx="4" fill="#f4b98a"/>
+            <rect x="102" y="322" width="44" height="6" rx="3" fill="#d9e2f2"/>
+            <!-- 盾牌 -->
+            <path d="M292 72 L372 104 V192 C372 262 334 302 292 322 C250 302 212 262 212 192 V104 Z"
+                  fill="url(#shieldGrad)" stroke="#ffffff" stroke-width="6"/>
+            <path d="M256 192 L282 220 L332 158" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- 爱心点缀 -->
+            <path d="M292 250 c-6 -8 -18 -8 -18 2 c0 8 10 14 18 20 c8 -6 18 -12 18 -20 c0 -10 -12 -10 -18 -2z" fill="#f97316"/>
+            <!-- 96110 提示 pill（醒目重点：橙底白字加粗放大 + 轻微脉冲，样式见 style.css .hotline-pill） -->
+            <g class="hotline-pill">
+              <rect x="201" y="38" width="196" height="44" rx="22" fill="#f97316" stroke="#ffffff" stroke-width="3"/>
+              <text x="299" y="67" text-anchor="middle" font-size="17" font-weight="900" fill="#ffffff">📞 反诈专线 96110</text>
+            </g>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================== 项目介绍：疫苗原理 ==================== -->
+    <section class="section" id="intro">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">项目介绍</span>
+          <h2 class="section-title">像打疫苗一样，提前练出反诈抗体</h2>
+          <p class="section-desc">
+            疫苗的原理，是提前接触「减毒」的病原体，让免疫系统在零风险中产生抗体。
+            我们把同样的思路用在反诈上：让长辈在安全沙箱里，先「接种」一次模拟诈骗。
+          </p>
+        </div>
+        <div class="vaccine-grid">
+          <div class="card hoverable vaccine-step reveal">
+            <div class="step-icon" aria-hidden="true">🧪</div>
+            <span class="step-num">第一步 · 模拟毒株</span>
+            <h3>还原真实骗局</h3>
+            <p>基于真实案例改编，动态生成冒充亲友、公检法、医保社保等长辈高频场景的模拟短信与话术，每次演练随机组合、不尽相同。</p>
+          </div>
+          <div class="card hoverable vaccine-step reveal">
+            <div class="step-icon" aria-hidden="true">💉</div>
+            <span class="step-num">第二步 · 安全接种</span>
+            <h3>零风险沙箱演练</h3>
+            <p>在完全隔离的演练环境里闯关答题，答错不损失一分钱，即时反馈拆解骗局套路。</p>
+          </div>
+          <div class="card hoverable vaccine-step reveal">
+            <div class="step-icon" aria-hidden="true">🛡️</div>
+            <span class="step-num">第三步 · 产生抗体</span>
+            <h3>形成识别免疫力</h3>
+            <p>每类骗局生成可量化的抗体值，随时间自然衰减；薄弱类型可一键打「加强针」专项补种，家长一眼看清补哪里。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 核心功能双卡片 ==================== -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">核心功能</span>
+          <h2 class="section-title">一端演练，一端查看</h2>
+          <p class="section-desc">长辈练得轻松，子女看得明白。</p>
+        </div>
+        <div class="feature-grid">
+          <div class="card hoverable feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">🧓</div>
+            <h3>✅ 长辈演练端</h3>
+            <p>游戏化闯关答题，把防骗知识变成一次次「实战演习」。</p>
+            <ul class="feature-list">
+              <li>六大高发骗局关卡，模拟诈骗短信话术</li>
+              <li>大字号、大按钮，手机电脑都好用</li>
+              <li>即时对错反馈 + 骗局套路解析</li>
+            </ul>
+          </div>
+          <div class="card hoverable feature-card accent reveal">
+            <div class="feature-icon" aria-hidden="true">👨‍👩‍👧</div>
+            <h3>✅ 子女查看端</h3>
+            <p>可视化反诈免疫力报告，一眼看清长辈的防骗水平。</p>
+            <ul class="feature-list">
+              <li>本次得分环形图 + 累计接种次数</li>
+              <li>各类骗局抗体谱，含衰减提示与薄弱高亮</li>
+              <li>一键生成加强针，针对薄弱类型专项补种</li>
+            </ul>
+          </div>
+        </div>
+        <!-- 骗局解剖台入口（核心功能区） -->
+        <a class="card hoverable analyze-entry reveal" href="analyze.html">
+          <div class="analyze-entry-icon" aria-hidden="true">🔬</div>
+          <div class="analyze-entry-text">
+            <h3>骗局解剖台 · 智能标注危险话术</h3>
+            <p>把一条诈骗短信逐句「解剖」，高亮危险话术并通俗解释，看清骗子每一步套路。</p>
+          </div>
+          <span class="btn btn-primary">进入解剖台 →</span>
+        </a>
+        <!-- 反诈图鉴入口（核心功能区） -->
+        <a class="card hoverable atlas-entry reveal" href="atlas.html">
+          <div class="atlas-entry-icon" aria-hidden="true">📖</div>
+          <div class="atlas-entry-text">
+            <h3>反诈图鉴 · 六大骗局深度拆解</h3>
+            <p>套路流程、识别口诀、官方核实渠道一卡看清，点开即学，长辈随时查阅。</p>
+          </div>
+          <span class="btn btn-outline">查看图鉴 →</span>
+        </a>
+        <!-- 微信分享入口（核心功能区） -->
+        <a class="card hoverable share-entry reveal" href="share.html">
+          <div class="share-entry-icon" aria-hidden="true">📲</div>
+          <div class="share-entry-text">
+            <h3>微信分享 · 一键转给长辈</h3>
+            <p>扫一扫直开、复制网址、保存朋友圈海报，把反诈演练轻松转进家族群。</p>
+          </div>
+          <span class="btn btn-wechat">去分享 →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== 安全保障（醒目高亮） ==================== -->
+    <section class="section" id="safety" style="padding-top: 0;">
+      <div class="container">
+        <div class="safety-section reveal">
+          <span class="section-eyebrow">安全保障</span>
+          <h2>三条底线，让演练绝对安全</h2>
+          <p class="safety-sub">本项目是纯前端模拟演练平台，所有「诈骗内容」均为虚构教学素材。</p>
+          <div class="safety-grid">
+            <div class="safety-item">
+              <span class="safety-num">①</span>
+              <h3>全程模拟标识</h3>
+              <p>页面全程带有【模拟演练 · 非真实消息】标识，每条短信气泡均标注【模拟短信】，绝不混淆真假。</p>
+            </div>
+            <div class="safety-item">
+              <span class="safety-num">②</span>
+              <h3>零真实外发</h3>
+              <p>不会发送任何真实短信、电话或外部消息，所有话术仅在当前页面内展示，演练与真实通信完全隔离。</p>
+            </div>
+            <div class="safety-item">
+              <span class="safety-num">③</span>
+              <h3>零隐私采集</h3>
+              <p>全程不采集身份证号、银行卡号、手机号等敏感隐私信息，答题记录仅保存在本机浏览器中。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 创新亮点 ==================== -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">创新亮点</span>
+          <h2 class="section-title">从「事后补救」到「主动免疫」</h2>
+          <p class="section-desc">传统反诈是事后补救式科普；本项目是主动免疫沉浸式训练，立意创新。</p>
+        </div>
+        <div class="compare-grid">
+          <div class="card compare-card old reveal">
+            <span class="compare-label">传统模式</span>
+            <h3>📺 被动观看科普</h3>
+            <p>看视频、读传单，知识「看过就忘」。长辈缺少真实体感，遇到骗子话术时仍然慌了神，属于事后补救。</p>
+          </div>
+          <div class="compare-arrow" aria-hidden="true">→</div>
+          <div class="card compare-card new reveal">
+            <span class="compare-label">本项目模式</span>
+            <h3>💉 主动免疫训练</h3>
+            <p>亲自「接一遍骗子的招」，在零风险沙箱中形成肌肉记忆。答错即时拆解，练完生成报告，免疫力可量化、可追踪。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand"><span aria-hidden="true">🛡️</span> 反诈疫苗</div>
+        <p>学科竞赛参赛展示作品 · 公益科普用途<br>© <span class="footer-year">2026</span> 反诈疫苗项目组 · 保留所有权利</p>
+      </div>
+      <span class="badge-sim footer-badge">模拟演练 · 非真实消息</span>
+    </div>
+  </footer>
+
+  <!-- 全局固定角标：页面全程可见模拟标识 -->
+  <div class="sim-badge" aria-hidden="true">🧪 模拟演练 · 非真实消息</div>
+
+  <script src="js/common.js"></script>
+</body>
+</html>

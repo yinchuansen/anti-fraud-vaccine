@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>骗局解剖台 · 反诈疫苗</title>
+  <meta name="description" content="反诈疫苗骗局解剖台：智能标注模拟诈骗短信中的危险话术，逐句高亮并通俗解释，看清骗子每一步套路。纯前端模拟演练，不发送任何真实信息。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<!-- body.analyze-page：顶部额外留出警示横幅高度（样式见 style.css 末尾） -->
+<body class="analyze-page">
+
+  <!-- ==================== 顶部：固定警示横幅 + 导航栏 ==================== -->
+  <header class="site-header">
+    <div class="sandbox-banner" role="alert">
+      ⚠️ 沙箱模拟演练：所有内容均为虚构，不会对外发送任何信息
+    </div>
+    <nav class="navbar" aria-label="主导航">
+      <div class="container">
+        <a class="logo" href="index.html">
+          <span class="logo-icon" aria-hidden="true">🛡️</span>
+          <span>反诈疫苗</span>
+        </a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="quiz.html">答题实战</a></li>
+          <li><a href="analyze.html" class="active">骗局解剖台</a></li>
+          <li><a href="atlas.html">反诈图鉴</a></li>
+          <li><a href="report.html">免疫力报告</a></li>
+          <li><a href="share.html">微信分享</a></li>
+          <li><a href="index.html#safety">安全保障</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="container analyze-wrap">
+
+      <!-- ==================== 页头 ==================== -->
+      <div class="section-head analyze-head reveal">
+        <span class="badge-sim">🧪 模拟演练 · 非真实消息</span>
+        <h1 class="section-title">🔬 骗局解剖台</h1>
+        <p class="section-desc">智能标注危险话术，逐句拆穿骗子套路。样本改编自真实案例、每次随机生成，仅供演练。</p>
+      </div>
+
+      <!-- ==================== 样本切换 ==================== -->
+      <div class="card dissect-picker reveal">
+        <div class="picker-label">📨 选择骗局类型（每次随机抽题），或点「换一条」：</div>
+        <div class="sample-chips" id="sample-chips"></div>
+      </div>
+
+      <!-- ==================== 短信展示 + 解剖控制 ==================== -->
+      <div class="card dissect-stage reveal">
+        <div class="sms-bubble">
+          <div class="sms-head">
+            <span class="badge-sim">【模拟短信】</span>
+            <span class="sms-sender" id="d-sender"></span>
+          </div>
+          <p class="sms-text dissect-text" id="d-text"></p>
+        </div>
+        <div class="dissect-controls">
+          <button class="btn btn-primary" id="btn-dissect">🔬 开始解剖</button>
+          <button class="btn btn-outline" id="btn-shuffle">🎲 换一条</button>
+          <button class="btn btn-outline" id="btn-back">← 返回</button>
+          <span class="dissect-progress" id="d-progress"></span>
+        </div>
+      </div>
+
+      <!-- ==================== 逐条解释卡片列表 ==================== -->
+      <div class="dissect-result" id="d-result" hidden>
+        <h2 class="dissect-result-title">📋 危险话术解剖报告</h2>
+        <div class="dissect-list" id="d-list"></div>
+        <div id="d-summary"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand"><span aria-hidden="true">🛡️</span> 反诈疫苗</div>
+        <p>学科竞赛参赛展示作品 · 公益科普用途<br>© <span class="footer-year">2026</span> 反诈疫苗项目组 · 保留所有权利</p>
+      </div>
+      <span class="badge-sim footer-badge">模拟演练 · 非真实消息</span>
+    </div>
+  </footer>
+
+  <div class="sim-badge" aria-hidden="true">🧪 模拟演练 · 非真实消息</div>
+
+  <!-- 脚本顺序：题库数据 → 公共脚本 → 解剖逻辑（纯前端，无网络请求） -->
+  <script src="js/questions.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/analyze.js"></script>
+</body>
+</html>

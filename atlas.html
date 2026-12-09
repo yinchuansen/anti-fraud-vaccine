@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>反诈图鉴 · 反诈疫苗</title>
+  <meta name="description" content="反诈疫苗反诈图鉴：六大高发骗局深度拆解，含套路流程、识别口诀与官方核实渠道。图鉴仅作教学，所有话术均为模拟。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ==================== 顶部导航栏 ==================== -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <div class="container">
+        <a class="logo" href="index.html">
+          <span class="logo-icon" aria-hidden="true">🛡️</span>
+          <span>反诈疫苗</span>
+        </a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="quiz.html">答题实战</a></li>
+          <li><a href="analyze.html">骗局解剖台</a></li>
+          <li><a href="atlas.html" class="active">反诈图鉴</a></li>
+          <li><a href="report.html">免疫力报告</a></li>
+          <li><a href="share.html">微信分享</a></li>
+          <li><a href="index.html#safety">安全保障</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="container atlas-wrap">
+
+      <!-- ==================== 页头导语 ==================== -->
+      <div class="section-head atlas-head reveal">
+        <span class="badge-sim">🧪 模拟演练 · 非真实消息</span>
+        <h1 class="section-title">📖 反诈图鉴</h1>
+        <p class="section-desc">六大高发骗局深度拆解，点开卡片看清套路、记住口诀。图鉴仅作教学，所有话术均为模拟，不会对外发送任何信息。</p>
+      </div>
+
+      <!-- ==================== 图鉴卡片网格（由 js/atlas.js 渲染） ==================== -->
+      <div class="atlas-grid" id="atlas-grid"></div>
+
+      <!-- ==================== 通用防骗提示 ==================== -->
+      <div class="card atlas-foot reveal">
+        <strong>🛡️ 通用防骗三原则：不轻信、不透露、不转账。</strong>
+        <p>遇到可疑情况，拨打反诈专线 96110 咨询；涉及医保社保拨 12333，紧急报警拨 110，政务投诉拨 12345。</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand"><span aria-hidden="true">🛡️</span> 反诈疫苗</div>
+        <p>学科竞赛参赛展示作品 · 公益科普用途<br>© <span class="footer-year">2026</span> 反诈疫苗项目组 · 保留所有权利</p>
+      </div>
+      <span class="badge-sim footer-badge">模拟演练 · 非真实消息</span>
+    </div>
+  </footer>
+
+  <div class="sim-badge" aria-hidden="true">🧪 模拟演练 · 非真实消息</div>
+
+  <!-- 脚本顺序：题库数据 → 公共脚本 → 图鉴逻辑（纯前端，无网络请求） -->
+  <script src="js/questions.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/atlas.js"></script>
+</body>
+</html>

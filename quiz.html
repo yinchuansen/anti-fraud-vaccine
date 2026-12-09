@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>答题实战 · 反诈疫苗</title>
+  <meta name="description" content="反诈疫苗答题实战：六大高发骗局关卡，模拟诈骗短信闯关演练，即时反馈骗局解析。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<!-- body.quiz-page：用于顶部额外留出警示横幅高度 -->
+<body class="quiz-page">
+
+  <!-- ==================== 顶部：固定警示横幅 + 导航栏 ==================== -->
+  <header class="site-header">
+    <!-- 页面最顶部固定警示横幅 -->
+    <div class="sandbox-banner" role="alert">
+      ⚠️ 沙箱模拟演练：所有内容均为虚构，不会对外发送任何信息
+    </div>
+    <nav class="navbar" aria-label="主导航">
+      <div class="container">
+        <a class="logo" href="index.html">
+          <span class="logo-icon" aria-hidden="true">🛡️</span>
+          <span>反诈疫苗</span>
+        </a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="quiz.html" class="active">答题实战</a></li>
+          <li><a href="analyze.html">骗局解剖台</a></li>
+          <li><a href="atlas.html">反诈图鉴</a></li>
+          <li><a href="report.html">免疫力报告</a></li>
+          <li><a href="share.html">微信分享</a></li>
+          <li><a href="index.html#safety">安全保障</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="quiz-wrap">
+
+      <!-- ==================== 顶部状态栏：关卡 / 得分 / 进度 ==================== -->
+      <div class="card quiz-status" aria-label="演练状态">
+        <div class="quiz-status-row">
+          <span class="quiz-level-pill" id="status-level">🎯 准备开始</span>
+          <span class="quiz-score" id="status-score">得分：0</span>
+        </div>
+        <div class="quiz-progress" aria-hidden="true">
+          <div class="quiz-progress-bar" id="status-progress"></div>
+        </div>
+      </div>
+
+      <!-- ==================== 演练舞台：开始 / 题目 / 关卡过渡 / 完成 ====================
+           以下内容由 js/quiz.js 动态渲染 -->
+      <div id="quiz-stage"></div>
+
+    </div>
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand"><span aria-hidden="true">🛡️</span> 反诈疫苗</div>
+        <p>学科竞赛参赛展示作品 · 公益科普用途<br>© <span class="footer-year">2026</span> 反诈疫苗项目组 · 保留所有权利</p>
+      </div>
+      <span class="badge-sim footer-badge">模拟演练 · 非真实消息</span>
+    </div>
+  </footer>
+
+  <div class="sim-badge" aria-hidden="true">🧪 模拟演练 · 非真实消息</div>
+
+  <!-- 脚本顺序：题库数据 → 公共脚本 → 答题逻辑 -->
+  <script src="js/questions.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

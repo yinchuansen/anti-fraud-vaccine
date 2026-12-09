@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>免疫力报告 · 反诈疫苗</title>
+  <meta name="description" content="反诈疫苗免疫力报告：环形图展示整体反诈得分，柱状图展示各类骗局答对率，标注薄弱风险项并给出科普建议。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ==================== 顶部导航栏 ==================== -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <div class="container">
+        <a class="logo" href="index.html">
+          <span class="logo-icon" aria-hidden="true">🛡️</span>
+          <span>反诈疫苗</span>
+        </a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="quiz.html">答题实战</a></li>
+          <li><a href="analyze.html">骗局解剖台</a></li>
+          <li><a href="atlas.html">反诈图鉴</a></li>
+          <li><a href="report.html" class="active">免疫力报告</a></li>
+          <li><a href="share.html">微信分享</a></li>
+          <li><a href="index.html#safety">安全保障</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="report-wrap">
+      <!-- ==================== 报告内容：由 js/report.js 动态渲染 ====================
+           有演练记录 → 环形得分图 + 分类柱状图 + 文字总结
+           无演练记录 → 空状态提示，引导先去答题 -->
+      <div id="report-root"></div>
+    </div>
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand"><span aria-hidden="true">🛡️</span> 反诈疫苗</div>
+        <p>学科竞赛参赛展示作品 · 公益科普用途<br>© <span class="footer-year">2026</span> 反诈疫苗项目组 · 保留所有权利</p>
+      </div>
+      <span class="badge-sim footer-badge">模拟演练 · 非真实消息</span>
+    </div>
+  </footer>
+
+  <div class="sim-badge" aria-hidden="true">🧪 模拟演练 · 非真实消息</div>
+
+  <!-- Chart.js 已下载到本地 lib/，离线双击 HTML 也能正常绘图；
+       如需升级版本，替换 lib/chart.umd.min.js 即可 -->
+  <script src="lib/chart.umd.min.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/report.js"></script>
+</body>
+</html>
